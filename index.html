@@ -1,0 +1,458 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Ifra Fatima Mohammad</title>
+<meta name="description" content="Ifra Fatima Mohammad: learning tech through a curious lens. AI and education, brain-computer interfaces and robotics.">
+<link rel="icon" href="img/favicon.png">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Marhey:wght@400;600&family=Patrick+Hand&family=Readex+Pro:wght@300;400;600&display=swap">
+<style>
+:root{color-scheme:light;--base:#f7e9f6;--pri:#e6b3d0;--acc:#a82774;--ink:#3b0d29;--lift:#fffafe}
+*{box-sizing:border-box;min-width:0}
+html{scroll-behavior:smooth;scroll-padding-top:76px}
+body{margin:0;background:var(--base);color:var(--ink);font:400 17px/1.65 "Readex Pro",system-ui,sans-serif;overflow-x:clip}
+h1,h2,h3{font-family:Marhey,"Readex Pro",sans-serif;font-weight:600;line-height:1.2;margin:0;text-wrap:balance}
+h1{font-size:clamp(32px,4.8vw,56px)}h2{font-size:clamp(30px,4vw,48px)}h3{font-size:23px}
+p{margin:0 0 1em;max-width:62ch}p:last-child{margin-bottom:0}
+a{color:var(--acc);text-underline-offset:4px}
+:focus-visible{outline:3px solid var(--acc);outline-offset:3px;border-radius:6px}
+.in{width:min(1160px,100% - 40px);margin-inline:auto}
+section{padding-block:clamp(48px,6vw,84px)}.lead{font-size:clamp(18px,1.8vw,22px);line-height:1.55}.hand{font:400 21px/1.3 "Patrick Hand",sans-serif}
+.pri{background:var(--pri)}.pri a:not(.btn){color:var(--ink)}.pri :focus-visible{outline-color:var(--ink)}
+.btn{display:inline-flex;align-items:center;justify-content:center;min-height:50px;padding:10px 26px;border-radius:99px;border:2px solid var(--acc);background:var(--acc);color:#fff;font:600 17px/1.3 "Readex Pro",sans-serif;text-decoration:none;cursor:pointer}
+.btn:hover{background:#8b1c5f;border-color:#8b1c5f}
+.btn.two{background:transparent;color:var(--acc)}.btn.two:hover{background:var(--lift);border-color:var(--acc)}
+.row{display:flex;flex-wrap:wrap;gap:14px}
+.doodle{display:block;width:100%;fill:none;stroke-linecap:round;stroke-linejoin:round;overflow:visible}
+svg .me{stroke:var(--acc);stroke-width:4;fill:none}svg .it{stroke:var(--ink);stroke-width:2.4;fill:none}svg .face{fill:var(--lift)}svg .me.hair{fill:var(--acc)}svg .it.hair{fill:var(--ink)}svg .me.dress{fill:#d27fb2}svg .it.dress{fill:var(--lift)}svg path.again{fill:none;stroke-width:1.6;opacity:.6}svg .dash{stroke-dasharray:3 7}
+.pol svg path{stroke-linecap:round}
+/* the figure is redrawn between two sketches, like a flip book */
+svg[data-d] g{animation:flip 1.2s steps(1) infinite}svg[data-d] g+g{animation-delay:-.6s;opacity:0}@keyframes flip{0%{opacity:1}50%{opacity:0}}
+[hidden]{display:none!important}
+@media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}*,*::before,*::after{animation:none!important;transition:none!important}}
+</style>
+</head>
+<body>
+
+<style>
+header{position:sticky;top:0;z-index:5;background:var(--base)}
+header .in{display:flex;align-items:center;justify-content:space-between;gap:8px 24px;min-height:64px}
+header a{text-decoration:none;color:var(--ink);display:inline-flex;align-items:center;min-height:44px}
+.name{font:600 20px/1.1 Marhey,sans-serif}
+nav{display:flex;gap:26px}nav a:hover,nav a[aria-current]{color:var(--acc);text-decoration:underline;text-decoration-thickness:3px}
+@media(max-width:640px){.name span{display:none}nav{gap:16px;font-size:15px}}
+</style>
+<header><div class="in">
+  <a class="name" href="#home">Ifra<span>&nbsp;Fatima Mohammad</span></a>
+  <nav aria-label="Main"><a href="#home" id="nav-home">Home</a><a href="#my-journey" id="nav-journey">My journey</a><a href="#coffee">Coffee?</a></nav>
+</div></header>
+
+<main id="home">
+<style>
+.hero{padding-top:clamp(18px,3vw,40px)}
+.herogrid{display:grid;grid-template-columns:minmax(0,1.1fr) minmax(0,1fr);gap:clamp(24px,5vw,72px);margin-top:clamp(16px,2vw,26px);align-items:center}
+.photo{margin:0;aspect-ratio:8/7;border-radius:36px 36px 36px 6px;overflow:hidden;background:var(--pri);display:grid;place-items:center;text-align:center}
+.photo img{width:100%;height:100%;object-fit:cover;display:block}
+.soc{display:flex;gap:10px;margin-top:14px}
+.soc a{width:48px;height:48px;display:grid;place-items:center;border-radius:50%;background:var(--lift);color:var(--acc)}
+.soc a:hover{background:var(--acc);color:#fff}.soc svg{width:23px;height:23px;fill:currentColor}
+.about p{font-size:clamp(17px,1.6vw,20px);margin-bottom:1.4em}
+@media(max-width:760px){.herogrid{grid-template-columns:minmax(0,1fr)}}
+</style>
+<section class="hero">
+  <div class="in">
+    <h1>Learning tech through a curious lens</h1>
+    <div class="herogrid">
+      <div>
+        <figure class="photo" id="photo"><figcaption class="hand">Ifra’s photo goes here</figcaption></figure>
+        <div class="soc">
+          <a data-link="linkedin" aria-label="LinkedIn"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M3 9h4v12H3zM5 3a2.2 2.2 0 1 1 0 4.4A2.2 2.2 0 0 1 5 3zm4.5 6h3.8v1.7c.6-1.1 2-2 3.8-2 3.900 0 4.900 2.400 4.900 5.900V21h-4v-5.700c0-1.500-.1-3.200-2-3.200s-2.500 1.500-2.500 3.100V21h-4z"/></svg></a>
+          <a data-link="github" aria-label="GitHub"><svg viewBox="0 0 16 16" aria-hidden="true"><path d="M8 0C3.580 0 0 3.580 0 8c0 3.540 2.290 6.530 5.470 7.590.4.070.55-.17.55-.38 0-.19-.01-.82-.01-1.490-2.010.37-2.530-.49-2.690-.94-.09-.23-.48-.94-.82-1.130-.28-.15-.68-.52-.01-.53.63-.01 1.080.58 1.230.82.72 1.210 1.870.87 2.330.66.07-.52.28-.87.51-1.070-1.780-.2-3.640-.89-3.640-3.950 0-.87.31-1.590.82-2.150-.08-.2-.36-1.020.08-2.120 0 0 .67-.21 2.200.82.64-.18 1.320-.27 2-.27s1.360.09 2 .27c1.530-1.040 2.200-.82 2.200-.82.44 1.100.16 1.920.08 2.120.51.56.82 1.270.82 2.150 0 3.070-1.870 3.750-3.650 3.950.29.25.54.73.54 1.480 0 1.070-.01 1.930-.01 2.200 0 .21.15.46.55.38A8.010 8.010 0 0 0 16 8c0-4.420-3.580-8-8-8z"/></svg></a>
+        </div>
+      </div>
+      <div class="about">
+        <p>Hi! I’m Ifra. I finished my A levels at 13, and I now work on AI and education, with a habit of wandering into brain-computer interfaces and robotics. I <span style="white-space:nowrap">co-founded</span> Connector.global with my sisters.</p>
+        <div class="row"><a class="btn" href="#my-journey">Read my story</a><a class="btn two" href="#coffee">Virtual coffee?</a></div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<style>
+.duo{display:grid;grid-template-columns:minmax(0,1.3fr) minmax(0,1fr);gap:clamp(28px,5vw,72px);align-items:center}
+.logo{background:var(--lift);border-radius:36px 36px 6px 36px;padding:30px 28px;text-align:center}
+.logo img{width:100%;max-width:330px;display:block;margin:0 auto 18px}
+.logo b{display:block;font:600 30px/1.2 Marhey,sans-serif;margin-bottom:16px;overflow-wrap:anywhere}
+.logo small{display:block;font-size:14px;margin-top:12px}
+@media(max-width:760px){.duo{grid-template-columns:minmax(0,1fr)}.duo .doodle{max-width:320px;margin-inline:auto}}
+</style>
+<section class="pri" id="connector">
+  <div class="in duo">
+    <div>
+      <h2>What I can’t stop thinking about</h2>
+      <p class="lead" style="margin-top:20px">After I took my gap year, my sisters and I got talking, and we kept finding loopholes and gaps in the education system. That realisation is what led to Connector.global.</p>
+      <p>It’s our EdTech startup, built around project-based learning for middle and high school students. I’m a co-founder and look after the tech side as Technology Integration Officer.</p>
+      <p>DAWN News even invited the three of us onto their morning show, Chai, Toast and Host. <a data-link="dawn">See what we said</a></p>
+    </div>
+    <div>
+      <svg class="doodle" data-d="puzzle"></svg>
+      <div class="logo">
+        <div id="logo"></div>
+        <a class="btn" href="https://connector.global/" target="_blank" rel="noopener">Come see Connector</a>
+        <small id="logonote">Official logo to be added</small>
+      </div>
+    </div>
+  </div>
+</section>
+
+<style>
+.znh{display:grid;grid-template-columns:minmax(0,2fr) minmax(0,1fr);gap:clamp(18px,3vw,36px);align-items:end}
+.znh>div{align-self:start}.znh .doodle{margin-bottom:-6px}
+.steps{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:clamp(18px,3vw,36px);margin:0;align-items:end;list-style:none;padding:0}
+.steps li{border-top:4px solid var(--acc);border-radius:3px;padding-top:16px}
+.steps time{color:var(--acc);font-weight:600}.steps h3{margin:2px 0 10px}.steps p{font-size:16px}
+@media(min-width:861px){.steps li:nth-child(1){min-height:300px}.steps li:nth-child(2){min-height:420px}.steps li:nth-child(3){min-height:500px}}
+@media(max-width:860px){.steps,.znh{grid-template-columns:minmax(0,1fr)}.znh .doodle{max-width:300px}}
+</style>
+<section class="zn" id="internships">
+  <div class="in">
+    <div class="znh"><div><h2>Finding my people at ZNotes</h2>
+    <p style="margin-top:14px">My remote internship, and the people who helped me grow in it.</p></div><svg class="doodle" data-d="team"></svg></div>
+    <ol class="steps">
+      <li><time>Late 2025</time><h3>Wellbeing Officer</h3>
+        <p>I applied to ZNotes with one hope: that every student would feel like part of the community. I also wanted to understand the social side of educational inequality, not only the lack of resources.</p></li>
+      <li><time>May 2026</time><h3>Deputy People Lead</h3>
+        <p>An interview with our then People Lead and Head of Ops led to a promotion, and opened the door to so much beyond wellbeing.</p>
+        <p>The two of them patiently showed me the many sides of looking after a team. We ran events in the ZNotes HeadQuarters, including the first-ever Debate Competition, and I worked with the Head of Ops to rethink onboarding, so every intern’s first moments with us would be ones to remember.</p></li>
+      <li><time>October 2026</time><h3>People Lead</h3>
+        <p>Stepping into this role felt natural, and I’m so grateful to be the youngest People Lead at ZNotes so far.</p>
+        <p>I get to keep doing what our team does best, which is people. Right now that means organising the second edition of our End of Year Awards.</p></li>
+    </ol>
+  </div>
+</section>
+
+<style>
+.pics{display:flex;justify-content:center;padding:10px 0}
+.pol{flex:0 1 250px;margin:0 -7px;background:var(--lift);padding:10px 10px 0;box-shadow:0 3px 12px #3b0d2926;transform:rotate(-4deg);transition:transform .2s;position:relative}
+.pol:nth-child(2){transform:rotate(3deg) translateY(12px)}.pol:nth-child(3){transform:rotate(-2deg) translateY(-4px)}
+.pol:hover{transform:rotate(0) scale(1.04);z-index:2}
+.pol::before{content:"";position:absolute;top:-10px;left:50%;width:64px;height:22px;margin-left:-32px;background:var(--pri);opacity:.85;transform:rotate(-3deg)}
+.pol img,.pol svg{display:block;width:100%;aspect-ratio:1;object-fit:cover;background:var(--base)}
+.pol figcaption{min-height:44px;padding:8px 2px;text-align:center;font-size:18px;line-height:1.3}
+.pol:only-child{flex-basis:340px;transform:rotate(-2deg)}
+.pol:only-child:hover{transform:rotate(0) scale(1.02)}
+.pri .pol::before{background:#c47aa8}
+.pol.tall{max-width:330px;margin:26px auto 0}.pol.tall img{aspect-ratio:4/5}
+.key{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:24px clamp(24px,5vw,64px);background:var(--lift);border-radius:36px 6px 36px 36px;padding:clamp(24px,3vw,38px);margin-top:40px}
+.key h3{color:var(--acc);margin-bottom:8px}
+@media(max-width:760px){.key{grid-template-columns:minmax(0,1fr)}}
+</style>
+<section class="pri" id="jpmc">
+  <div class="in">
+    <div class="duo">
+      <div>
+        <h2>The summer that stayed with me</h2>
+        <p class="lead" style="margin-top:20px">In the summer of 2026 I joined Jinnah Postgraduate Medical Centre (JPMC) as a social intern. I hadn’t quite understood how much the month ahead would mean to me.</p>
+        <p>My home was the CyberKnife and Tomotherapy unit, where I got to see the Accuray CyberKnife S7 up close and learn why it matters. Our department manager taught us and looked out for us the whole way through, and the medical physicists and assisting staff were just as generous with their time.</p>
+        <p>They explained that the CyberKnife is a robot with six degrees of freedom. It uses radiotherapy to treat cancer in certain areas of the body, which makes the process much shorter and, most importantly, non-invasive.</p>
+      </div>
+      <div><svg class="doodle" data-d="robot"></svg>
+        <figure class="pol tall"><img src="img/jpmc-manual.jpg" alt="An open Accuray treatment planning manual beside Ifra’s handwritten notes, a pen and a highlighter"><figcaption class="hand">me vs. the treatment planning manual</figcaption></figure></div>
+    </div>
+    <div class="key">
+      <div><h3>Care that costs patients nothing</h3><p>This was one golden thing about the CyberKnife at JPMC. Treatment that would normally cost tens of thousands of dollars is completely free for patients here, thanks to the Patients’ Aid Foundation (PAF). I later got to explore their departments too.</p></div>
+      <div><h3>Wandering the other wards</h3><p>We also spent time learning about Radiology, Psychiatry and Behavioural Sciences, Nephrology and the OPD. Towards the end I watched a live robotic cholecystectomy (a gallbladder removal), one of the moments I hold on to most.</p></div>
+    </div>
+  </div>
+</section>
+
+<section id="hackathons">
+  <div class="in">
+    <div class="duo">
+      <div><h2>Hackathons, and the hackies I made</h2>
+        <p class="lead" style="margin-top:20px">Somewhere in between all of this, I joined a few hackathons, each with its own purpose.</p>
+        <p>One of my favourites was Sunbeam Karachi. I was one of more than 800 attendees, and it ended up becoming the largest all-girls hackathon in Pakistan.</p>
+        <p>I call the things I make at hackathons my hackies. These two games are the ones I’m fondest of.</p></div>
+      <svg class="doodle" data-d="hack"></svg>
+    </div>
+    <div class="key">
+      <div><h3>Whimsy Wisteria</h3><p>A cosy little florist game that runs in your browser, made for the theme “perfect day”.</p></div>
+      <div><h3>The Cursed Run</h3><p>A wizard dashes about collecting points for his potion. One wrong move and he loses his points, and falls right off the map. I made this one in Godot.</p></div>
+    </div>
+  </div>
+</section>
+
+<style>
+.cof{display:grid;grid-template-columns:minmax(0,.8fr) minmax(0,1.2fr);gap:clamp(28px,5vw,72px);align-items:start;padding-bottom:clamp(48px,7vw,92px)}
+form{background:var(--lift);border-radius:36px 36px 6px 36px;padding:clamp(22px,3.500vw,40px);display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:20px}
+.full{grid-column:1/-1}label{font-weight:600;display:block;margin-bottom:6px}
+input,textarea{width:100%;font:400 16px/1.5 "Readex Pro",sans-serif;color:var(--ink);background:var(--base);border:2px solid #b0669a;border-radius:12px;padding:11px 14px;min-height:50px}
+textarea{min-height:150px;resize:vertical;display:block}
+input:focus,textarea:focus{border-color:var(--acc);outline:3px solid var(--pri);outline-offset:0}
+#count{font-size:14px;margin:6px 0 0}#count.over{color:#a3123a;font-weight:600}
+#done{background:var(--lift);border-radius:36px 36px 6px 36px;padding:clamp(22px,3.500vw,40px)}
+#done pre{white-space:pre-wrap;overflow-wrap:anywhere;font:400 15px/1.6 "Readex Pro",sans-serif;background:var(--base);border-radius:12px;padding:16px;max-height:300px;overflow:auto}
+.pri #done a:not(.btn){color:var(--acc)}
+@media(max-width:860px){.cof{grid-template-columns:minmax(0,1fr)}}@media(max-width:480px){form{grid-template-columns:minmax(0,1fr)}}
+</style>
+<section class="pri" id="coffee">
+  <div class="in cof">
+    <div><h2>Let’s have a virtual coffee!</h2>
+      <p class="lead" style="margin-top:20px">I’d love to hear from you, whether it’s about AI in classrooms, brain-computer interfaces, robots, or a question you’ve had since you were small.</p>
+      <p>Pick a time that suits you and tell me a little about what’s on your mind.</p><svg class="doodle" data-d="coffee" style="max-width:360px;margin-top:20px"></svg></div>
+    <div>
+      <form id="form" novalidate>
+        <div><label for="f-name">Name</label><input id="f-name" name="name" autocomplete="name" maxlength="100" required></div>
+        <div><label for="f-email">Your email, for my reply</label><input id="f-email" name="email" type="email" autocomplete="email" maxlength="150" required></div>
+        <div class="full"><label for="f-location">Location</label><input id="f-location" name="location" placeholder="City and country" maxlength="120" required></div>
+        <div><label for="f-date">Date</label><input id="f-date" name="date" type="date" required></div>
+        <div><label for="f-time">Time, in Pakistan (PKT)</label><input id="f-time" name="time" type="time" required></div>
+        <div class="full"><label for="f-topic">Topic</label><textarea id="f-topic" name="topic" aria-describedby="count" required></textarea><p id="count" aria-live="polite">0 of 250 words</p></div>
+        <div class="full"><button class="btn" id="send" type="submit">Ask Ifra for coffee</button><p id="err" role="alert" style="margin-top:12px;color:#a3123a;font-weight:600"></p></div>
+      </form>
+      <div id="done" tabindex="-1" hidden></div>
+    </div>
+  </div>
+</section>
+</main>
+
+<main id="my-journey" hidden>
+<style>
+.jh{padding:clamp(24px,4vw,52px) 0 clamp(28px,4vw,52px)}
+.age{padding-block:clamp(36px,5vw,64px)}
+.age .in{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.35fr);gap:20px clamp(24px,5vw,72px);align-items:center}
+.ab{display:grid;gap:14px;justify-items:start}.ab .doodle{width:auto;height:190px;max-width:100%}
+.big{font:600 clamp(76px,11vw,140px)/.95 Marhey,sans-serif;margin:0;color:var(--acc)}
+.big small{display:block;font:400 17px/1.4 "Readex Pro",sans-serif;margin-bottom:8px;color:var(--ink)}
+.age h2{margin-bottom:16px;font-size:clamp(26px,3.2vw,38px)}
+.sub{display:flex;flex-wrap:wrap;gap:12px 10px;list-style:none;padding:0;margin:20px 0 0}
+.sub button{position:relative;min-height:44px;background:var(--lift);color:var(--ink);border:2px solid transparent;border-radius:99px;padding:6px 18px;font:400 17px/1.4 "Readex Pro",sans-serif;cursor:pointer;transition:transform .18s,background .18s,color .18s}
+.sub button span{position:absolute;left:50%;bottom:calc(100% + 7px);transform:translate(-50%,8px) scale(.8);opacity:0;pointer-events:none;white-space:nowrap;background:var(--ink);color:#fff;border-radius:12px 12px 12px 3px;padding:4px 13px;font:400 18px/1.4 "Patrick Hand",sans-serif;transition:.18s;z-index:2}
+.sub button:hover,.sub button:focus{background:var(--acc);color:#fff;transform:rotate(-3deg) translateY(-3px)}
+.sub li:nth-child(even) button:hover,.sub li:nth-child(even) button:focus{transform:rotate(3deg) translateY(-3px)}
+.sub button:hover span,.sub button:focus span{opacity:1;transform:translate(-50%,0)}
+.gap{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:22px 32px;margin:24px 0 0}.gap h3{margin-bottom:4px}
+.tl{width:190px;border-radius:28px 28px 28px 6px;overflow:hidden}
+.tl img{width:100%;display:block}
+@media(max-width:860px){.age .in{grid-template-columns:minmax(0,1fr)}}@media(max-width:520px){.gap{grid-template-columns:minmax(0,1fr)}}
+</style>
+<section class="jh"><div class="in duo"><div><h1>It started with two exams and very patient sisters.</h1>
+  <p class="lead" style="margin-top:20px">I finished my A levels at 13, which still feels a little funny to say. I didn’t get there on my own, so here’s how it really went.</p></div><svg class="doodle" data-d="climb"></svg></div></section>
+<section class="age pri"><div class="in"><div class="ab"><p class="big"><small>I was</small>10</p><svg class="doodle" data-d="exam" data-v="56 30 232 188"></svg></div><div><h2>My first two O levels</h2>
+  <p>I started studying for Computer Science and English as a Second Language about 5 to 6 months before the final exams. That’s how I discovered mind maps help way more than one thinks. Oh, and at least an hour of play time was a must! :]</p></div></div></section>
+<section class="age"><div class="in"><div class="ab"><p class="big"><small>In 2023, I was</small>11</p><svg class="doodle" data-d="juggle" data-v="28 8 244 214"></svg></div><div><h2>Eight subjects, and a lot of help</h2>
+  <p>It took me almost a year, but I got through my O levels in these subjects. It was around this time that I began realising my broader field of interest and started exploring a bit. But A levels cut it off a bit…</p>
+  <ul class="sub" data-s="Maths|Computer Science|English|Physics|Chemistry|Urdu|Pakistan Studies|Islamiyat"></ul></div></div></section>
+<section class="age pri"><div class="in"><div class="ab"><p class="big"><small>I was</small>13</p><svg class="doodle" data-d="cap" data-v="56 8 188 214"></svg></div><div><h2>A levels, from home</h2>
+  <p>I finally completed my A levels in Maths, CS and Physics, from Homebridge by Beaconhouse. With lots of help from my teachers and family, I discovered a fabulous way of practising past papers rather than just redoing them. It helped me understand both the material and the exam pattern!</p>
+  <ul class="sub" data-s="Maths|Physics|Computer Science"></ul></div></div></section>
+<section class="age"><div class="in"><div class="ab"><p class="big"><small>Now I’m</small>14</p><svg class="doodle" data-d="sign" data-v="42 28 222 192"></svg></div><div><h2>A gap year, to work out what’s next</h2>
+  <p>I’m taking my time to choose a university and find my passion in tech. It’s been a full year already.</p>
+  <div class="gap">
+    <div><h3>Connector.global</h3><p>Co-founded with my sisters. I’m the Technology Integration Officer. <a href="#connector">How it started</a></p></div>
+    <div><h3>BCI Spring School</h3><p>In March I got to spend time learning about brain-computer interfaces.</p></div>
+    <div><h3>Two internships</h3><p>One remote, at <a href="#internships">ZNotes</a>, and one in person, at <a href="#jpmc">JPMC</a>.</p></div>
+    <div><h3>Hackathons</h3><p>Sunbeam Karachi, a few others, and <a href="#hackathons">two games I’m fond of</a>.</p></div>
+  </div></div></div></section>
+<section class="age pri"><div class="in"><div class="ab"><div class="tl" id="tifl-logo"><span class="hand">tifl logo goes here</span></div><svg class="doodle" data-d="ask" data-v="36 16 238 202"></svg></div><div><h2>Where I keep my questions</h2>
+  <p>Tifl means child. It’s my page for articles about tech, written by asking the sort of questions a curious child would ask.</p>
+  <p><a data-link="tifl">Have a read of tifl</a></p></div></div></section>
+
+<style>
+.free{padding-bottom:clamp(48px,7vw,92px)}
+.fun{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.1fr);gap:24px clamp(24px,5vw,72px);align-items:center;margin-top:clamp(36px,5vw,64px)}
+.fun:nth-of-type(even)>div:first-child{order:2}
+.fun h3{font-size:32px}.fun p{font-size:18px;margin-top:10px}
+.fun .doodle{max-width:230px;margin-bottom:14px}.fun .solo{max-width:300px;margin:0 auto}
+@media(max-width:760px){.fun{grid-template-columns:minmax(0,1fr)}.fun:nth-of-type(even)>div:first-child{order:0}}
+</style>
+<section class="free"><div class="in"><h2>How do I spend my free time?</h2>
+  <div class="fun"><div><svg class="doodle" data-d="read"></svg><h3>Reading</h3>
+    <p>I’ve been a reader for as far back as I can remember, and I don’t really like my words being interrupted by pictures. I enjoy a bit of everything, but my favourites are astronomy, astrophysics and basically any early-teen novel.</p>
+    <p>Some all-time favourites: <i>Contact</i> by Carl Sagan, <i>The Little White Horse</i> by Elizabeth Goudge and <i>Before the Big Bang</i> by Laura Mersini-Houghton. And I’d happily read pretty much anything by Paulo Coelho!</p></div>
+    <div class="pics" data-p="reading"></div></div>
+  <div class="fun"><div><svg class="doodle" data-d="cats"></svg><h3>Cats</h3>
+    <p>Cats have always been a constant in my life. Right now I’ve got two munchkins who are menaces to society, but their cuteness lets them get away with all their schemes. :]</p></div>
+    <div class="pics" data-p="cats"></div></div>
+  <div class="fun"><div><h3>Music</h3>
+    <p>Music is something I live off of and is, in my opinion, the second best way to block out unwanted thoughts. My favourites are band music, hip-hop, alternative hip-hop and R&amp;B, with a blend of pop-rock at the end.</p>
+    <p>My all-time recommendation would be <i>Before The Sun Explodes</i> by KickFlip.</p></div>
+    <svg class="doodle solo" data-d="music" data-v="30 20 262 202"></svg></div>
+  <div class="row" style="margin-top:56px"><a class="btn" href="#coffee">Virtual coffee?</a><a class="btn two" href="#home">Back to home</a></div>
+</div></section>
+</main>
+
+<style>
+footer{background:var(--ink);color:var(--base);padding:30px 0}footer .in{display:flex;flex-wrap:wrap;gap:8px 28px;justify-content:space-between;align-items:center}
+footer a{color:var(--base);display:inline-flex;align-items:center;min-height:44px}footer :focus-visible{outline-color:var(--base)}footer nav{flex-wrap:wrap}footer nav a:hover{color:#fff}
+#toast{position:fixed;left:50%;bottom:22px;transform:translateX(-50%);background:var(--ink);color:#fff;border-radius:16px;padding:12px 22px;width:max-content;max-width:calc(100% - 32px);z-index:9;border:2px solid var(--pri)}
+</style>
+<footer><div class="in"><span>Ifra Fatima Mohammad</span><nav aria-label="Footer"><a href="https://connector.global/" target="_blank" rel="noopener">Connector</a><a data-link="tifl">tifl</a><a data-link="linkedin">LinkedIn</a><a data-link="github">GitHub</a></nav></div></footer>
+<div id="toast" role="status" hidden></div>
+
+<script>
+{
+/* ---- Fill these in. Everything on the site updates from here. ---- */
+const SITE = {
+  photo:    'img/ifra.jpg',   // e.g. 'ifra.jpg', saved beside this file
+  logo:     'img/connector-logo.png',   // e.g. 'connector-logo.png', saved beside this file
+  tiflLogo: 'img/tifl-logo.png',   // e.g. 'tifl-logo.png'
+  photos: {       // one to three each, e.g. {src:'cat-1.jpg', caption:'plotting something'}
+    reading: [{src:'img/favourite-books.jpg', caption:'a few I’d happily reread', alt:'Five books: Anne of Green Gables, The Little White Horse, Before the Big Bang, Artificial Intelligence and The Pilgrimage'}],
+    cats:    [{src:'img/minnie.jpg', caption:'Minnie, sunbathing innocently', alt:'Minnie, a fluffy white cat with blue eyes, lying in the sun'}, {src:'img/aina.jpg', caption:'Aina, judging you a little', alt:'Aina, a white cat with golden eyes, sitting beside some books'}]
+  },
+  linkedin: 'https://www.linkedin.com/in/ifra-mohammad/',
+  github:   'https://github.com/Iframohammad47',
+  tifl:     'https://www.linkedin.com/company/tifliteratingsystems/',
+  dawn:     'https://youtu.be/aoAMvYHJDsk',
+  formKey:  '',   // Web3Forms access key. With it the form sends by itself and the email address below can be deleted.
+  email:    'iframohammad2012@gmail.com'  // used only while formKey is empty
+};
+const $ = id => document.getElementById(id);
+
+/* ---- The stick girl. Each scene is a list of strokes on a 300 x 224 sheet, redrawn with a hand wobble. ----
+   a = her, p = props. Capital letter = straight strokes, small = curved. o/O = circle (x,y radius). - = dashed.
+   F/f = face, H/h = hair, D/d = dress, for her / for a friend. */
+const person = (hd, n, hip, arms, legs, friend) => {
+  const c = friend ? {a:'p',o:'o',f:'f',h:'h',d:'d'} : {a:'a',o:'O',f:'F',h:'H',d:'D'}, [x, y] = hd;
+  const s = [n[0] + (hip[0]-n[0])*.16, n[1] + (hip[1]-n[1])*.16], P = l => l.map(p => p.join()).join(' '), at = l => P(l.map(([a,b]) => [x+a, y+b]));
+  const [knee, foot] = legs[0], seated = Math.abs(knee[1]-hip[1]) < 50 && Math.abs(knee[0]-hip[0]) > 30, len = Math.min(26, (foot[1]-hip[1])*.4);
+  const dress = seated ? [[s[0]-6,s[1]],[s[0]+7,s[1]],[hip[0]+13,hip[1]-14],[knee[0]-8,knee[1]-8],[knee[0]-6,knee[1]+9],[hip[0]-9,hip[1]+5]]
+    : [[s[0]-7,s[1]],[s[0]+7,s[1]],[hip[0]+8,hip[1]-20],[hip[0]+24,hip[1]+len],[hip[0]-24,hip[1]+len],[hip[0]-8,hip[1]-20]];
+  const back = {bun: `${c.h} ${at([[-9,-20],[-8,-30],[2,-34],[11,-29],[9,-19]])}z`, short: `${c.h} ${at([[-20,6],[-21,-8],[-10,-22],[8,-23],[20,-11],[20,6]])}z`}[friend] || `${c.h} ${at([[-23,27],[-25,4],[-19,-15],[-1,-24],[18,-16],[25,3],[24,27],[12,20],[-11,20]])}z`;
+  return [...legs.map(l => `${c.a} ${P([hip,...l])}`), `${c.a} ${P([n,hip])}`, `${c.d} ${P(dress)}z`, back, ...arms.map(l => `${c.a} ${P([s,...l])}`),
+    `${c.f} ${hd} 17`, `${c.h} ${at([[-17,-1],[-14,-12],[0,-18],[14,-12],[17,0],[8,-8],[-3,-6]])}z`,
+    `${c.o} ${x-6},${y+1} 1.3`, `${c.o} ${x+7},${y+1} 1.3`, `s${friend ? 'p' : 'a'} ${at([[-5,7],[1,10],[7,7]])}`];
+};
+const man = (...a) => person(...a);
+const stool = ['P 58,164 108,163','P 70,164 64,214','P 98,164 104,214'];
+const SCENES = {
+puzzle: [...man([72,56],[72,76],[70,140],[[[96,96],[126,92]],[[92,116],[126,118]]],[[[84,176],[90,214]],[[60,178],[48,214]]]),'P 128,84 166,84 166,98','p 166,98 178,94 183,104 178,114 166,110','P 166,110 166,124 128,124 128,84','P 240,84 200,84 200,46 290,46 290,214 200,214 200,124 240,124','P 240,84 240,98','p 240,98 252,94 257,104 252,114 240,110','P 240,110 240,214','P 240,84 240,46','P 240,166 290,166','p 20,216 110,215'],
+team: [...person([34,84],[34,102],[34,152],[[[20,126],[26,144]],[[56,112],[74,92]]],[[[28,182],[26,213]],[[40,182],[43,213]]],'bun'),...person([190,80],[190,98],[190,152],[[[168,102],[150,68]],[[212,112],[228,98]]],[[[184,182],[181,213]],[[197,182],[200,213]]],'short'),...person([264,86],[264,104],[264,154],[[[246,110],[230,98]],[[284,104],[290,78]]],[[[258,184],[256,213]],[[270,184],[273,213]]],'long'),...man([112,72],[112,90],[112,148],[[[134,100],[148,66]],[[92,112],[76,92]]],[[[105,180],[102,213]],[[119,180],[123,213]]]),'p 150,46 139,34 143,26 150,33 157,26 162,34 150,46','P 132,46 126,40','P 168,46 175,40'],
+robot: [...man([42,74],[42,94],[41,152],[[[60,114],[78,108]],[[58,126],[76,124]]],[[[52,184],[56,214]],[[32,184],[24,214]]]),'P 74,96 95,92 99,124 78,128z','P 80,104 91,102','P 82,112 93,110','P 118,214 125,187 163,187 170,214z','P 136,186 128,120 188,58 230,70','P 153,186 146,127 192,79 226,88','o 144,184 8','o 137,123 10','o 190,69 11','P 226,64 252,71 258,98 236,105 221,90z','P 239,105 253,101 257,113 243,117z','- 251,120 257,152','P 186,174 296,174 296,182 186,182z','P 240,182 240,214','P 220,214 262,214','o 204,163 9','p 214,167 240,157 290,171'],
+hack: [...man([88,72],[88,92],[82,160],[[[112,124],[158,130]],[[106,134],[154,138]]],[[[126,162],[126,212]],[[120,170],[110,213]]]),...stool,'P 126,142 292,141','P 142,142 142,214','P 280,142 280,214','P 170,140 162,100 222,100 230,140z','P 186,126 178,118 186,110','P 206,110 212,118 206,126','p 56,56 86,46 120,54','P 66,52 92,2 110,50','p 84,28 94,32 102,28','P 246,141 243,118 272,118 268,141z','p 257,118 250,88 262,66 284,74','o 284,81 4','o 281,90 4','o 285,98 3.5','o 282,106 2.5','o 262,74 4','o 265,83 4','o 262,92 3','o 273,78 3.5','o 274,87 3'],
+coffee: [...man([82,74],[82,94],[80,160],[[[104,122],[126,132]],[[100,136],[126,144]]],[[[122,164],[122,212]],[[116,172],[106,213]]]),...stool,'P 116,152 286,151','P 200,152 200,212','P 170,215 232,214','P 127,124 131,150 151,150 155,124z','p 154,130 164,133 152,143','p 135,115 131,106 137,97','p 146,115 142,106 148,97','P 184,150 180,88 262,88 266,150z','o 222,112 13','p 216,115 222,119 228,115','o 218,109 1','o 227,109 1','p 198,148 222,130 246,148','P 222,125 222,132'],
+climb: [...man([138,54],[138,74],[140,130],[[[164,86],[186,70]],[[118,96],[110,116]]],[[[134,162],[126,189]],[[166,136],[176,163]]]),'P 90,190 290,190 290,214 90,214z','P 146,164 282,164 282,190 146,190z','P 204,138 288,138 288,164 204,164z','P 108,190 108,214','P 164,164 164,190','P 222,138 222,164','P 258,138 258,72','P 258,74 290,86 258,98'],
+exam: [...man([88,72],[88,92],[82,160],[[[116,118],[158,122]],[[108,134],[146,138]]],[[[126,162],[126,212]],[[120,170],[110,213]]]),...stool,'P 126,142 280,141','P 142,142 142,214','P 266,142 266,214','P 150,138 214,136','P 152,133 212,131','P 156,132 172,100','o 236,60 26','P 236,60 236,42','P 236,60 248,66','P 228,140 228,120 258,120 258,140'],
+juggle: [...man([150,106],[150,126],[150,172],[[[182,134],[196,106]],[[118,134],[104,106]]],[[[162,196],[168,218]],[[138,196],[130,218]]]),...[...Array(8)].map((_,i) => { const t = Math.PI*(1+i/7), x = 150+112*Math.cos(t), y = 112+88*Math.sin(t), r = i%2 ? 3 : -3; return `P ${x-12},${y-9+r} ${x+12},${y-9-r} ${x+12},${y+9-r} ${x-12},${y+9+r}z`; }),...[...Array(8)].map((_,i) => { const t = Math.PI*(1+i/7), x = 150+112*Math.cos(t), y = 112+88*Math.sin(t), r = i%2 ? 3 : -3; return `P ${x-6},${y-9+r/2} ${x-6},${y+9+r/2}`; })],
+cap: [...man([150,88],[150,108],[150,158],[[[178,104],[190,66]],[[122,104],[110,66]]],[[[176,172],[168,198]],[[124,172],[134,198]]]),'P 112,30 150,14 188,30 150,46z','p 128,38 130,54 150,60 170,54 172,38','P 150,30 184,36 184,54','p 100,216 150,220 200,216','P 70,60 78,68','P 226,52 218,62','P 60,110 70,112','P 240,108 230,112','P 84,30 88,40','P 216,20 212,30'],
+sign: [...man([84,72],[84,92],[82,150],[[[116,96],[106,66]],[[62,114],[72,136]]],[[[94,182],[98,215]],[[72,182],[62,215]]]),'P 200,215 200,34','P 208,215 208,34','P 158,46 244,44 260,58 244,72 158,72z','P 248,86 164,86 148,100 164,114 248,114z','P 168,128 240,126 254,139 240,152 168,152z','p 172,60 190,57 210,60 230,57','p 176,101 200,98 232,101','p 180,140 204,138 228,140','p 180,217 206,214 232,217'],
+ask: [...man([92,108],[92,128],[88,204],[[[114,154],[136,164]]],[[[128,160],[148,214]],[[118,168],[132,214]]]),'p 40,216 70,214','p 170,64 178,34 212,22 252,30 270,58 254,90 214,100 180,90 170,64','p 206,54 208,42 222,38 233,48 226,62 220,72','o 220,82 1.6','o 150,92 7','o 132,102 4'],
+read: [...man([98,70],[98,90],[92,160],[[[112,130],[128,132]],[[106,136],[126,142]]],[[[142,160],[146,212]],[[134,168],[128,213]]]),'P 122,112 148,122 174,110 174,142 148,154 122,144z','P 148,122 148,154','p 156,126 164,124 170,120','p 156,135 164,133 170,129','p 58,176 50,110 62,78 74,84 76,150','p 60,176 90,172 128,176 132,190 126,200 60,200 52,188 60,176','P 66,200 62,215','P 118,200 120,215','P 226,215 226,82','P 206,215 246,215','P 208,82 216,48 238,48 248,82z'],
+cats: [...man([66,100],[66,118],[62,194],[[[96,150],[134,140]],[[50,152],[44,196]]],[[[106,184],[140,212]],[[100,196],[128,214]]]),'p 163,164 148,188 152,214 200,214 204,190 190,164','p 168,214 168,196','p 184,214 184,196','p 200,210 222,212 226,194 214,186','f 176,146 19','P 160,137 159,115 173,128','P 180,128 194,115 193,138','o 169,144 1.4','o 184,144 1.4','P 174,150 179,150 176,153z','p 169,155 173,158 176,154 180,158 184,155','P 158,150 144,148','P 158,154 145,158','P 195,150 208,148','P 195,154 207,158','p 238,214 230,196 246,180 272,180 290,194 290,214 238,214','p 290,208 270,218 252,208','f 242,192 13','P 231,186 230,170 240,180','P 245,180 255,170 254,187','p 234,192 237,194 240,192','p 245,192 248,194 251,192','p 239,199 242,201 245,199','P 262,160 270,160 262,169 271,169','P 278,144 288,144 278,155 289,155','p 14,217 120,216 296,217'],
+music: [...man([140,70],[142,90],[136,150],[[[168,96],[186,70]],[[112,102],[96,80]]],[[[164,176],[152,212]],[[112,178],[96,206]]]),'p 113,68 116,46 140,38 164,46 167,68','P 106,62 116,62 116,82 106,82z','P 164,62 174,62 174,82 164,82z','o 222,98 7','P 229,97 229,62 248,68','o 252,150 7','P 259,149 259,114','P 259,114 280,110 280,142','o 273,143 7','o 48,60 6','P 54,59 54,30 70,36','p 60,216 130,214','p 170,215 210,216'],
+icoReading: ['P 60,70 150,92 240,68 240,166 150,192 60,168z','P 150,92 150,192','p 80,96 108,100 134,108','p 80,118 108,122 134,130','p 166,108 194,100 222,94','p 166,130 194,122 222,116'],
+icoCats: ['o 150,122 58','P 104,86 98,34 136,66','P 166,66 204,34 198,88','o 130,114 4','o 172,114 4','P 144,132 157,132 150,140z','p 134,148 142,154 150,142 158,154 168,148','P 192,130 236,122','P 192,140 236,146','P 108,130 64,122','P 108,140 64,146']
+};
+const draw = (list, seed) => {
+  const rnd = () => (seed = (seed * 16807) % 2147483647) / 2147483647 - .5, f = n => n.toFixed(1);
+  let out = '';
+  for (const s of list) {
+    let [k, ...r] = s.split(' '), pts, w = k[0] === 's' ? .8 : 2.6, shut = s.endsWith('z');
+    const pass = i => {
+      if (/[ofF]/i.test(k)) { const [x, y] = r[0].split(',').map(Number), R = +r[1], a0 = rnd()*6; pts = [];
+        if (R < 2) return `M${f(x)} ${f(y)}l.1 .1`;
+        for (let t = 0; t <= 9; t++) { const a = a0 + t*Math.PI/4.1, q = R*(1 + rnd()*.07 + (t > 7 ? .04 : 0)); pts.push([x + q*Math.cos(a), y + q*Math.sin(a)]); }
+      } else { pts = r.map(p => p.replace('z','').split(',').map(Number)); if (shut) pts.push(pts[0]); pts = pts.map(([x,y]) => [x + rnd()*w, y + rnd()*w]); }
+      let d = `M${f(pts[0][0])} ${f(pts[0][1])}`;
+      if (/[PADd-]/.test(k)) for (let n = 1; n < pts.length; n++) { const [a,b] = [pts[n-1], pts[n]]; d += `Q${f((a[0]+b[0])/2 + rnd()*4)} ${f((a[1]+b[1])/2 + rnd()*4)} ${f(b[0])} ${f(b[1])}`; }
+      else for (let n = 0; n < pts.length-1; n++) { const a = pts[n-1]||pts[n], b = pts[n], c = pts[n+1], e = pts[n+2]||c; d += `C${f(b[0]+(c[0]-a[0])/6)} ${f(b[1]+(c[1]-a[1])/6)} ${f(c[0]-(e[0]-b[0])/6)} ${f(c[1]-(e[1]-b[1])/6)} ${f(c[0])} ${f(c[1])}`; }
+      return d;
+    };
+    const c = {'-':'it dash',F:'me face',f:'it face',H:'me hair',h:'it hair',D:'me dress',d:'it dress'}[k] || (/a|A|O/.test(k) ? 'me' : 'it');
+    out += `<path class="${c}" d="${pass(0)}"/><path class="${c} again" d="${pass(1)}"/>`;
+  }
+  return out;
+};
+document.querySelectorAll('svg[data-d]').forEach((s, i) => sketch(s, i));
+function sketch(s, i) { s.setAttribute('viewBox', s.dataset.v || '0 0 300 224'); s.setAttribute('aria-hidden', 'true'); s.innerHTML = `<g>${draw(SCENES[s.dataset.d], 77 + i*13)}</g><g>${draw(SCENES[s.dataset.d], 991 + i*17)}</g>`; }
+
+/* subjects: hover, tap or tab */
+const NOTE = {Maths:'a² + b² = c²','Computer Science':'print("hello!")',English:'once upon a time…',Physics:'F = ma',Chemistry:'2H₂ + O₂ → 2H₂O',Urdu:'اردو','Pakistan Studies':'est. 1947',Islamiyat:'علم, knowledge'};
+document.querySelectorAll('[data-s]').forEach(u => u.innerHTML = u.dataset.s.split('|').map(n => `<li><button type="button">${n}<span>${NOTE[n].replace(/"/g,'&quot;')}</span></button></li>`).join(''));
+
+/* free-time photos */
+let q = 40;
+document.querySelectorAll('[data-p]').forEach(box => SITE.photos[box.dataset.p].forEach(({src, caption, alt}) => {
+  const fig = document.createElement('figure'), cap = document.createElement('figcaption'); fig.className = 'pol'; cap.className = 'hand';
+  if (src) { fig.append(Object.assign(new Image(), {src, alt: alt || caption || `One of Ifra’s ${box.dataset.p} photos`})); cap.textContent = caption; }
+  else { const s = document.createElementNS('http://www.w3.org/2000/svg', 'svg'); s.dataset.d = 'ico' + box.dataset.p[0].toUpperCase() + box.dataset.p.slice(1); sketch(s, q++); fig.append(s); cap.textContent = 'photo goes here'; }
+  fig.append(cap); box.append(fig);
+}));
+
+/* links */
+let hush;
+const toast = t => { $('toast').textContent = t; $('toast').hidden = false; clearTimeout(hush); hush = setTimeout(() => $('toast').hidden = true, 3500); };
+const names = {linkedin:'LinkedIn', github:'GitHub', tifl:'tifl', dawn:'video'};
+document.querySelectorAll('[data-link]').forEach(a => {
+  const k = a.dataset.link;
+  if (SITE[k]) { a.href = SITE[k]; a.target = '_blank'; a.rel = 'noopener'; }
+  else { a.href = '#'; a.addEventListener('click', e => { e.preventDefault(); toast(`The ${names[k]} link is still to be added.`); }); }
+});
+const pic = (src, alt) => Object.assign(new Image(), {src, alt});
+if (SITE.photo) $('photo').replaceChildren(pic(SITE.photo, 'Ifra smiling on a bench in front of a blue floral mosaic'));
+if (SITE.logo) { $('logo').replaceChildren(pic(SITE.logo, 'Connector logo')); $('logonote').remove(); }
+
+if (SITE.tiflLogo) $('tifl-logo').replaceChildren(pic(SITE.tiflLogo, 'tifl logo'));
+
+/* two views: home and my-journey */
+const route = () => {
+  const h = location.hash.slice(1), j = h === 'my-journey';
+  $('my-journey').hidden = !j; $('home').hidden = j;
+  $('nav-journey').toggleAttribute('aria-current', j); $('nav-home').toggleAttribute('aria-current', !j);
+  if (j) $('nav-journey').setAttribute('aria-current', 'page'); else $('nav-home').setAttribute('aria-current', 'page');
+  const t = !j && h !== 'home' && h && $(h);
+  if (t) t.scrollIntoView({behavior:'instant'}); else if (h) scrollTo({top:0, behavior:'instant'});
+};
+addEventListener('hashchange', route); route();
+
+/* form */
+const MAX = 250, words = s => (s.trim().match(/\S+/g) || []).length;
+const count = () => { const n = words($('f-topic').value); $('count').textContent = n > MAX ? `${n} of ${MAX} words. Please cut ${n - MAX}.` : `${n} of ${MAX} words`; $('count').className = n > MAX ? 'over' : ''; return n; };
+$('f-topic').addEventListener('input', count); count();
+const today = () => { const d = new Date(), p = n => String(n).padStart(2, '0'); return `${d.getFullYear()}-${p(d.getMonth() + 1)}-${p(d.getDate())}`; };
+$('f-date').min = today();
+
+const el = (tag, text, props) => Object.assign(document.createElement(tag), {textContent: text}, props);
+const finish = nodes => { $('done').replaceChildren(...nodes); $('form').hidden = true; $('done').hidden = false; $('done').focus(); };
+const stop = (id, msg) => { $('err').textContent = msg; $(id).focus(); };
+
+$('form').addEventListener('submit', async e => {
+  e.preventDefault(); $('err').textContent = '';
+  const v = Object.fromEntries(new FormData($('form')));
+  for (const [k, m] of [['name','Add your name.'],['email','Add your email so Ifra can reply.'],['location','Add your city and country.'],['date','Pick a date.'],['time','Pick a time.'],['topic','Say what you’d like to talk about.']])
+    if (!v[k].trim()) return stop('f-' + k, m);
+  if (!$('f-email').checkValidity()) return stop('f-email', 'Check your email address. It should look like name@example.com.');
+  if (v.date < today()) return stop('f-date', 'Pick a date from today onwards.');
+  if (count() > MAX) return stop('f-topic', `Keep the topic to ${MAX} words.`);
+
+  const subject = `Virtual coffee with ${v.name}`;
+  const body = `Name: ${v.name}\nEmail: ${v.email}\nLocation: ${v.location}\nDate: ${v.date}\nTime: ${v.time} (Pakistan time)\n\nTopic:\n${v.topic}`;
+
+  if (SITE.formKey) {
+    $('send').disabled = true; $('send').textContent = 'Sending…';
+    try {
+      const r = await fetch('https://api.web3forms.com/submit', {method:'POST', headers:{'Content-Type':'application/json', Accept:'application/json'}, body: JSON.stringify({access_key: SITE.formKey, subject, ...v})});
+      if (!r.ok) throw 0;
+      $('form').reset(); count();
+      finish([el('h3', 'Your request is with Ifra'), el('p', `She’ll reply to ${v.email}.`)]);
+    } catch { $('err').textContent = 'That didn’t send. Check your connection and try again.'; }
+    $('send').disabled = false; $('send').textContent = 'Ask Ifra for coffee';
+    return;
+  }
+
+  const link = `mailto:${SITE.email}?subject=${encodeURIComponent(subject)}&body=${encodeURIComponent(body.replace(/\n/g, '\r\n'))}`;
+  const open = el('a', 'Open in my email app', {href: link, className: 'btn'});
+  const copy = el('button', 'Copy message', {type:'button', className:'btn two'});
+  copy.onclick = async () => { try { await navigator.clipboard.writeText(body); copy.textContent = 'Copied'; } catch { toast('Select the message and copy it by hand.'); } };
+  const back = el('button', 'Edit', {type:'button', className:'btn two'});
+  back.onclick = () => { $('done').hidden = true; $('form').hidden = false; $('f-name').focus(); };
+  const row = el('div', '', {className:'row'}); row.append(open, copy, back);
+  finish([el('h3', 'One last step: send it'), el('p', `Your message is ready but not sent yet. Send it from your email app to ${SITE.email}.`), el('pre', body), row]);
+});
+}
+</script>
+</body>
+</html>
